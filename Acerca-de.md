@@ -1,0 +1,1 @@
+El Sistema de Citas Médicas es una solución de software diseñada para optimizar el control básico de un consultorio médico. Permite registrar el personal de salud (Doctores), los usuarios que solicitan el servicio (Pacientes) y la generación de agendas vinculando ambos componentes con fechas y horas específicas.
